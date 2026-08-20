@@ -1,0 +1,9 @@
+Time=0    | Reset=1 | Duty Cycle=  0 | PWM=0
+Time=20   | Reset=0 | Duty Cycle= 64 | PWM=0
+Time=25   | Reset=0 | Duty Cycle= 64 | PWM=1
+Time=...
+Time=2580  | Reset=0 | Duty Cycle=128 | PWM=1
+Time=...
+Time=5140  | Reset=0 | Duty Cycle=192 | PWM=1
+Time=...
+Time=7700  | Reset=0 | Duty Cycle=255 | PWM=1
